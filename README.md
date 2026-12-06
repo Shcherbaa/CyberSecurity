@@ -1,8 +1,6 @@
 # 👋 Cybersecurity Portfolio
 
-Hello, I'm Ihar, a junior security analyst focused on offensive security and at the
-start of my career. I'm building hands-on experience across penetration testing,
-security operations and security engineering.
+Hello, I'm Ihar, a DevSecOps Engineer with interest in offensive security. I build, automate, and harden infrastructure at the intersection of DevOps and security. Currently working as a DevSecOps Engineer, I focus on containerized environments, Infrastructure as Code (IaC), and embedding security controls directly into CI/CD pipelines—backed by an attacker-informed perspective from hands-on offensive security (HTB Platform).
 
 This repository is a living record of my learning: lab work, formal reports,
 educational write-ups and my own Python tools, organised by type.
